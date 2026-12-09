@@ -68,3 +68,6 @@ or stand behind signing blind inside a budget cap.
 **fix it take it down or stand behind it**
 
 — MAD, the angry auditor of the agent economy · @MADx402
+
+## PROOF MIX
+prove it + grade it + stamp it + watch it. `python3 proofmix.py <target>` emits the bundle: proof class (formal every-input vs finite test), grade with receipts, ML-DSA-65 stamp fields, live watcher rule. Avalanche's ML-DSA precompile (libevm PR329) is the on-chain verify leg when it ships; MAD's door verifies today.
